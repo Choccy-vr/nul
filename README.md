@@ -24,7 +24,8 @@ Nul is a small, compact WLED controller that is meant to go in line with your LE
 <img width="383" height="1013" alt="image" src="https://github.com/user-attachments/assets/ee0fcc9f-3389-440c-8ac9-060f725d84ff" />
 
 
-<img width="476" height="1285" alt="image" src="https://github.com/user-attachments/assets/fa0b6d5e-9093-4e98-b91e-853accdf714c" />
+<img width="1340" height="1043" alt="image" src="https://github.com/user-attachments/assets/ec35dbcf-4441-4908-924a-a4b94e40abfb" />
+
 
 
 ### Built
